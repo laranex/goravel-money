@@ -2,7 +2,7 @@
 
 All notable changes to `goravel-money` will be documented in this file.
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 Initial release, the Goravel counterpart of `laranex/laravel-money` with the same features, rules and numbers. The version number matches the other Laranex packages, so the module path carries the major version: import `github.com/laranex/goravel-money/v4`.
 
